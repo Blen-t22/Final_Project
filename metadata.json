@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI Firewall Dashboard",
+  "description": "A comprehensive cybersecurity dashboard for AI-powered firewall management, threat detection, and VPN monitoring.",
+  "requestFramePermissions": []
+}
